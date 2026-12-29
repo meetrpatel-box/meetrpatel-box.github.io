@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://meetrpatel-box.github.io/sitemap.xml
+
